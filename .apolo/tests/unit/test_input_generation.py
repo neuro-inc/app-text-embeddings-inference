@@ -84,12 +84,13 @@ async def test_tei_values_generation(setup_clients):
             "--max-client-batch-size=16",
         ]
 
-        # Verify Text Embeddings gets ONLY auth middleware (no strip headers)
+        # Verify Text Embeddings gets the auth and token filter middlewares
         assert (
             helm_params["ingress"]["annotations"][
                 "traefik.ingress.kubernetes.io/router.middlewares"
             ]
-            == "platform-platform-control-plane-ingress-auth@kubernetescrd"
+            == "platform-platform-control-plane-ingress-auth@kubernetescrd,"
+            "platform-platform-control-plane-token-filter@kubernetescrd"
         )
 
 
