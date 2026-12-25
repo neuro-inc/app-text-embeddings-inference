@@ -361,14 +361,14 @@ yarl = ">=1.23.0,<2.0.0"
 
 [[package]]
 name = "apolo-sdk"
-version = "26.11.2"
+version = "26.12.0"
 description = "Apolo SDK"
 optional = false
 python-versions = ">=3.12.0"
 groups = ["main"]
 files = [
-    {file = "apolo_sdk-26.11.2-py3-none-any.whl", hash = "sha256:3c35077337454e750d24f044fed4105abe0a412dc9f993ed35f2c70412eaadf5"},
-    {file = "apolo_sdk-26.11.2.tar.gz", hash = "sha256:822cd785f270687549cc508222f8be2329e27a6bd4bc9a3e40c226ca2156960d"},
+    {file = "apolo_sdk-26.12.0-py3-none-any.whl", hash = "sha256:49d85fcb842161d5c1c3736dacf08f62f90c9bbea891bcdf72918fd0d8ffe11c"},
+    {file = "apolo_sdk-26.12.0.tar.gz", hash = "sha256:5301862149be23742f3c31bc1e31bbb9a715b154f05fc86c0e84cefa92f1e2fe"},
 ]
 
 [package.dependencies]
@@ -378,7 +378,7 @@ aiohttp = ">=3.11.3"
 azure-storage-blob = ">=12.8.1,!=12.9.0"
 certifi = "*"
 google-auth = ">=2.0.2"
-neuro-admin-client = "25.12.0"
+neuro-admin-client = "26.12.7"
 neuro-config-client = "26.3.1"
 packaging = ">=20.4"
 python-dateutil = ">=2.7.0"
@@ -1917,23 +1917,24 @@ files = [
 
 [[package]]
 name = "neuro-admin-client"
-version = "25.12.0"
-description = "Internal client for Neu.ro admin service"
+version = "26.12.7"
+description = "Internal client for Apolo admin service"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "neuro_admin_client-25.12.0-py3-none-any.whl", hash = "sha256:9b23dc96a0279a994ec8e30518fd859d504be241aa4209f90c1c498c561186ce"},
-    {file = "neuro_admin_client-25.12.0.tar.gz", hash = "sha256:0142f412d7a5a708ea9861ce81eabe377c50b02b3d694ff0a5bc5f0461cf1a67"},
+    {file = "neuro_admin_client-26.12.7-py3-none-any.whl", hash = "sha256:7973567fd3f53a9fd58d64f5d764c2cd389129317d3e254ff089eaf707a261a5"},
+    {file = "neuro_admin_client-26.12.7.tar.gz", hash = "sha256:5d31bbfe7321ed6dd5fe678d99d67c2240553a078c99e69464ef0a67eb77f87b"},
 ]
 
 [package.dependencies]
-aiohttp = {version = ">=3.11.3", extras = ["speedups"]}
-aiohttp-security = ">=0.4.0"
-multidict = ">=6"
-python-jose = ">=3.0.1"
-typing-extensions = ">=4.15.0"
-yarl = ">=1.22"
+aiohttp = {version = ">=3.14.5", extras = ["speedups"]}
+aiohttp-security = ">=0.5.0"
+multidict = ">=7.1.0"
+pydantic = ">=2.12,<3"
+python-jose = ">=3.5.0"
+typing-extensions = ">=4.16.0"
+yarl = ">=1.25.1"
 
 [[package]]
 name = "neuro-config-client"
@@ -3164,4 +3165,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.14.10,<4.0"
-content-hash = "a0cbc9472c06def73763f13b964e5358d0158a9e852061e0523b2817cb2e8f07"
+content-hash = "af4413209b4bcceeffd0849c2195bead712d2e77f264643b5bbfd364203fc4e6"
