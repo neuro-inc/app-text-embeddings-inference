@@ -2812,14 +2812,14 @@ files = [
 
 [[package]]
 name = "types-pyyaml"
-version = "6.0.12.20261113"
+version = "6.0.12.20261226"
 description = "Typing stubs for PyYAML"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "types_pyyaml-6.0.12.20261113-py3-none-any.whl", hash = "sha256:3600749e613748afdc4327f0b17c3296cf880cdbc7335f320007abd9dd815f67"},
-    {file = "types_pyyaml-6.0.12.20261113.tar.gz", hash = "sha256:0828be2580fd94151182364f4d0158e4de62fdbeeb8d4296f7f7d2b6c22bb640"},
+    {file = "types_pyyaml-6.0.12.20261226-py3-none-any.whl", hash = "sha256:2d7464f60c2ebd63502e8498f3d5dd04c5eb36b22bf2610855ca9a73ed5809c3"},
+    {file = "types_pyyaml-6.0.12.20261226.tar.gz", hash = "sha256:bc72ae110960900c6538e9c1e734d8a79f322479984ed85a1dbd4e0198da20b1"},
 ]
 
 [[package]]
@@ -3164,4 +3164,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.14.10,<4.0"
-content-hash = "a0cbc9472c06def73763f13b964e5358d0158a9e852061e0523b2817cb2e8f07"
+content-hash = "8a6021165ce221f1e0a40dc78c020bad04a7f5467850b33177d45ac8ee94f3f5"
